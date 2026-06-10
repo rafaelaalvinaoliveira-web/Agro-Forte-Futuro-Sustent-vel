@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Agro<span>Sustentável</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#pilares">Pilares</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>Unindo a força do campo com a tecnologia do amanhã para alimentar o mundo em harmonia com a natureza.</p>
+            <a href="#sobre" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <h2>A Força que Alimenta, o Cuidado que Preserva</h2>
+        <p>Acreditamos que a produtividade agrícola e a preservação ambiental andam de mãos dadas. Nosso foco é promover práticas agrícolas inovadoras que garantam a segurança alimentar sem comprometer as próximas gerações.</p>
+    </section>
+
+    <section id="pilares" class="pilares">
+        <div class="card">
+            <h3>Tecnologia Verde</h3>
+            <p>Uso de inteligência artificial e drones para otimizar o plantio e reduzir o desperdício de recursos.</p>
+        </div>
+        <div class="card">
+            <h3>Preservação</h3>
+            <p>Manejo consciente do solo e proteção de fontes de água nativas dentro das propriedades agrícolas.</p>
+        </div>
+        <div class="card">
+            <h3>Energia Limpa</h3>
+            <p>Incentivo ao uso de energia solar e biomassa para mover as operações no campo.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Agro Sustentável. Cultivando um futuro melhor.</p>
+    </footer>
+
+</body>
+</html>
